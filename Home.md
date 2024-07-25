@@ -25,10 +25,10 @@ With an Open Blueprint Editor, and using the Push-To-Talk Function.
 Command: "NODE 0 MOVE LEFT 200"
 
 Before:
-![[Example-Pre-Node-Movement.png]]
+![[Images/Example-Pre-Node-Movement.png]]
 
 After:
-![[Example-After-Node-Movement.png]]
+![[Images/Example-After-Node-Movement.png]]
 
 
 ## Plugin Runtime
