@@ -1,6 +1,6 @@
 
 Once the both the plugin its dependecy *Python Editor Script Plugin* is installed and enabled.\
-You can now start to use the plugin the next time you launch your projects editor. If you have any issues with the installation, please refer back to the [Installation](Installation.md) guide.
+You can now start to use the plugin the next time you launch your projects editor. If you have any issues with the installation, please refer back to the [Installation Guide](Basics/Installation).
 
 ## Usage
 
@@ -21,7 +21,7 @@ On release of the Push-To-Talk Key, the plugin will attempt to recognize the com
 The Transcription Visualizer is a small dynamicly sized window that displays by default the last 2 transcriptions.\
 With the Visualizer hovering over the bottom center of the top active window in the editor.
 
-![Transcription-Visualizer Image]('Images/Transcription-Visualizer.png')
+![Transcription-Visualizer Image](Images/Transcription-Visualizer.png)
 
 #### Commands
 

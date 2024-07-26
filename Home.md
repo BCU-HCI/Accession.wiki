@@ -26,11 +26,11 @@ Command: "NODE 4 MOVE LEFT 200"
 
 Before:
 
-[Pre-Movement Graph Editor Image]('Images/Example-Pre-Node-Movement.png')
+![Pre-Movement Graph Editor Image](Images/Example-Pre-Node-Movement.png)
 
 After:
 
-[Post-Movement Graph Editor Image](Images/Example-After-Node-Movement.png)
+![Post-Movement Graph Editor Image](Images/Example-After-Node-Movement.png)
 
 ## Plugin Runtime
 
@@ -43,6 +43,6 @@ Here is a flowchart outlining each runtime component:
 
 ## Next Steps
 
-First, read the [[Installation]] page for plugin installation.
-Then, follow the instructions provided in the [[Getting Started]] page.
+First, read the [Installation Page](Installation) for plugin installation.
+Then, follow the instructions provided in the [Getting Started Page](Basics/Getting%20Started).
 
