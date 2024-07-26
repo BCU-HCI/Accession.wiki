@@ -22,13 +22,15 @@ Further information around the GPU requirements can be found in the [Faster-Whis
 ## Example
 
 With an Open Blueprint Editor, and using the Push-To-Talk Function.
-Command: "NODE 0 MOVE LEFT 200"
+Command: "NODE 4 MOVE LEFT 200"
 
 Before:
-[[Images/Example-Pre-Node-Movement.png]]
+
+![[Images/Example-Pre-Node-Movement.png]]
 
 After:
-[[Images/Example-After-Node-Movement.png]]
+
+![[Images/Example-After-Node-Movement.png]]
 
 ## Plugin Runtime
 
