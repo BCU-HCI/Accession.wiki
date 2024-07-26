@@ -21,7 +21,7 @@ On release of the Push-To-Talk Key, the plugin will attempt to recognize the com
 The Transcription Visualizer is a small dynamicly sized window that displays by default the last 2 transcriptions.\
 With the Visualizer hovering over the bottom center of the top active window in the editor.
 
-![[../Images/Transcription-Visualizer.png]]
+[[../Images/Transcription-Visualizer.png]]
 
 #### Commands
 

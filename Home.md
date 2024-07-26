@@ -26,11 +26,11 @@ Command: "NODE 4 MOVE LEFT 200"
 
 Before:
 
-![[Images/Example-Pre-Node-Movement.png]]
+[[Images/Example-Pre-Node-Movement.png]]
 
 After:
 
-![[Images/Example-After-Node-Movement.png]]
+[[Images/Example-After-Node-Movement.png]]
 
 ## Plugin Runtime
 
