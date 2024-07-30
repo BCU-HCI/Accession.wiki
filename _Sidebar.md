@@ -5,7 +5,7 @@
 ### Basics
 [[Installation]]\
 [[Getting Started]]\
-[[Phrase Tree Architecture]]\
+[[Phrase Tree Architecture|Phrase-Tree-Architecture]]
 
 ### Phrase Tree Architecture
 
