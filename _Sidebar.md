@@ -1,5 +1,5 @@
 
-[[Home|Wiki Home Page]]\
+[[Wiki Home Page|Home]]\
 [API Reference]()
 
 ### Basics
@@ -11,10 +11,11 @@
 
 
 ### Command Lists
-[[Commands|List Home]]
 
-- [[Node-Editor|Node Editor Commands]]
-- [[View|Localized View Commands]]
-- [[Input|UserInput Commands]]
-- [[Window|Window Commands]]
+[[List Home|Commands]]
+
+- [[Node Editor Commands|Node-Editor]]
+- [[Localized View Commands|View]]
+- [[UserInput Commands|Input]]
+- [[Window Commands|Window]]
 
