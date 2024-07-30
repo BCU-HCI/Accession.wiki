@@ -40,6 +40,6 @@ Example: `C:\Path\To\Your\Projects\Root\Plugins`
 Clone or download the plugin source into your projects `Plugins` folder.\
 Install Visual Studio with the "C++ for Video Games Development" modules.\
 Regenerate the projects solution file (right click on the `.uproject` and choose `Generate Visual Studio project files`).\
-Open the Solution in Visual Studio and build it.
+Open the Solution in Visual Studio and build it (`F5` by default).
 
 </details>
