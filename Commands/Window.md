@@ -11,7 +11,7 @@ Example:
 ---
 
 ## Toolbar
-Performs opertions on the current active window's toolbar.
+Performs operations on the current active window's toolbar.
 
 <details>
 <summary>Child Commands</summary>

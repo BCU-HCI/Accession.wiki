@@ -1,15 +1,41 @@
+```
+DISCLAIMER: CURRENTLY ONLY SUPPORTED ON THE WINDOWS PLATFORM
+```
 
-Currently the plugin is only supported on windows, due to the [cppzmq]() dependency.
+## Requirements
 
-For use in projects the `Python Editor Script Plugin` is required (Per Project).
+### Compatible Unreal Version
+- Unreal 5.3
+- Unreal 5.4
+- Unreal 5.5
 
-To enable the plugin dependency:
+All versions of Unreal Engine 5 can be downloaded through the [Epic Games Launcher](https://www.unrealengine.com/en-US/download).
+
+
+### Python Editor Script Plugin
+
+To enable the `Python Editor Script Plugin` dependency:
 1. Open your Project, and choose **Edit > Plugins** from the main menu.
 2. In the **Plugins** window, go to the **scripting** section.
 3. Find the **Python Editor Script Plugin** in the right-hand panel, and check its **Enabled** box.
 4. Then restart the editor.
 
 For further details see [Scripting the unreal editor using python](https://dev.epicgames.com/documentation/en-us/unreal-engine/scripting-the-unreal-editor-using-python).
+*(This plugin must be enabled on a per project basis)*
+
+### GPU Support
+```
+DISCLAIMER: Hardware Acceleration is only available through CUDA / NVIDIA GPUs
+```
+
+#### NVIDIA
+Transcription execution can be performed through the use of [CUDA Toolkit](https://developer.nvidia.com/cuda-downloads).
+
+With the following CUDA Library Requirements:
+- [cuBLAS for CUDA 12](https://developer.nvidia.com/cublas)
+- [cuDNN 8 for CUDA 12](https://developer.nvidia.com/cudnn)
+
+## Plugin Installation
 
 <details>
 <summary>
@@ -17,7 +43,7 @@ For further details see [Scripting the unreal editor using python](https://dev.e
 # Precompiled Installation (Blueprint and C++ Projects)
 </summary>
 
-Get the [latest release](https://github.com/F-Dudley/OpenAccessibility/releases) of the precompiled plugin compatible with your target unreal version.
+Get the [latest release](https://github.com/BCU-HCI/Accession/releases) of the precompiled plugin compatible with your target unreal version.
 
 ## Engine Install
 

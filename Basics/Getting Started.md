@@ -1,14 +1,16 @@
 
-Once the both the plugin its dependecy *Python Editor Script Plugin* is installed and enabled.\
+Once the both the plugin its dependency *Python Editor Script Plugin* is installed and enabled.\
 You can now start to use the plugin the next time you launch your projects editor. If you have any issues with the installation, please refer back to the [Installation Guide](Basics/Installation).
 
 ## Usage
 
 The plugin is designed on an activity based system, where actions can be performed based on the current active component of the editor.\
+
 Such as:
 - Active Toolkit (Node-Based Editor, Level Editor, etc)
 - Active Window
 
+[Further Information](Basics/Usage)
 ### Voice Commands
 
 By default the plugin uses a Push-To-Talk system, where you can press a key to activate the voice recognition, and release to stop.\
