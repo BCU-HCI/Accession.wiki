@@ -11,9 +11,9 @@
 ### Phrase Tree Architecture
 
 
-### Command Lists
+### Commands
 
-[[Commands]]
+[[Home|Commands]]
 
 - [[Node Editor Commands|Node-Editor]]
 - [[Localized View Commands|View]]
