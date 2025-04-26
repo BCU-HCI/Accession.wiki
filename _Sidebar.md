@@ -8,9 +8,6 @@
 [[Usage]]\
 [[Phrase Tree Architecture|Phrase-Tree-Architecture]]
 
-### Phrase Tree Architecture
-
-
 ### Commands
 
 [[Home|Commands]]
