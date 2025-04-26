@@ -1,5 +1,5 @@
 
-[[Home|Wiki Home]]\
+[[Home]]\
 [API Reference](https://bcu-hci.github.io/Accession/)
 
 ### Basics
@@ -8,12 +8,9 @@
 [[Usage]]\
 [[Phrase Tree Architecture|Phrase-Tree-Architecture]]
 
-### Phrase Tree Architecture
+### Commands
 
-
-### Command Lists
-
-[[Commands]]
+[[Home|Commands]]
 
 - [[Node Editor Commands|Node-Editor]]
 - [[Localized View Commands|View]]
