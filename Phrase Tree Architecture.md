@@ -1,7 +1,7 @@
 
 ## Phrase Tree Architecture
 
-All components of the Phrase Tree derrive from the base class `FPhraseNode`.\
+All components of the Phrase Tree derive from the base class `FPhraseNode`.\
 This class is the base for all nodes in the tree. With each node following the same structure, for easy traversal.
 
 Each Phrase Node contains methods for:
@@ -15,7 +15,7 @@ Each Phrase Node contains methods for:
 - **Basic Node** - Generic node with no special properties but uses fuzzy matching (Levenshtein distance) to match the provided phrase, with an acceptance of 2 deviations.
 - **Input Node** - Nodes that require acceptable input from the phrase (IE: "0", "1", "UP", "DOWN", etc). With the accepted input being recorded during propagation.
 - **Context Node** - Nodes that still use fuzzy matching for the provided phrase but change the "Mode" of the editor and phrase tree (IE: "Context Menus", "Movement Modes", etc), with the Context Node becoming the new propagation root until the "Mode" object loses focus or is closed.
-- **Event Node** - Nodes that have no input requirements but trigger a Phraese Tree Function Event upon reaching them.
+- **Event Node** - Nodes that have no input requirements but trigger a Phrase Tree Function Event upon reaching them.
 
 ## Propagation
 

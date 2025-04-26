@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Basics/Usage.md",
+                "file": "Phrase Tree Architecture.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Usage"
+              "title": "Phrase Tree Architecture"
             }
           },
           {
@@ -106,7 +106,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Basics/Usage.md",
+                "file": "Phrase Tree Architecture.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -116,7 +116,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Usage"
+              "title": "Backlinks for Phrase Tree Architecture"
             }
           },
           {
@@ -125,12 +125,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Basics/Usage.md",
+                "file": "Phrase Tree Architecture.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Usage"
+              "title": "Outgoing links from Phrase Tree Architecture"
             }
           },
           {
@@ -154,13 +154,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Basics/Usage.md",
+                "file": "Phrase Tree Architecture.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Usage"
+              "title": "Outline of Phrase Tree Architecture"
             }
           }
         ]
@@ -180,27 +180,28 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "374e338d28aacfbe",
+  "active": "77fabc3e62fadb8d",
   "lastOpenFiles": [
+    "Home.md",
+    "Commands.md",
+    "Images/Example-After-Node-Movement.png",
+    "Commands/Window.md",
+    "Commands/View.md",
+    "Commands/Node-Editor.md",
+    "Commands/Input.md",
+    "Basics/Usage.md",
+    "Basics/Installation.md",
+    "Basics/Getting Started.md",
+    "Phrase Tree Architecture.md",
+    "_Sidebar.md",
     "Images/Node-Add-Menu.png",
     "Images/Node-Add-Menu.png",
     "Images/Graph-Locomotion.png",
-    "Commands.md",
-    "Basics/Usage.md",
-    "_Sidebar.md",
     "List Home.md",
-    "Basics/Installation.md",
-    "Home.md",
     "Images/Tree-Propagation.png",
-    "Basics/Getting Started.md",
     "Images/Unreal-Window.png",
-    "Images/Example-After-Node-Movement.png",
     "Images/Example-Pre-Node-Movement.png",
     "Images/Transcription-Visualizer.png",
-    "Commands/Window.md",
-    "Commands/Node-Editor.md",
-    "Commands/View.md",
-    "Commands/Input.md",
     "Misc",
     "Advanced Usage",
     "Basics",
