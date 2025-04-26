@@ -1,5 +1,5 @@
 
-[[Home|Wiki Home]]\
+[[Home]]\
 [API Reference](https://bcu-hci.github.io/Accession/)
 
 ### Basics
