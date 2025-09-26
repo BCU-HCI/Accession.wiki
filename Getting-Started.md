@@ -10,13 +10,14 @@ Such as:
 - Active Toolkit (Node-Based Editor, Level Editor, etc)
 - Active Window
 
-[Further Information](Basics/Usage)
+[Further Information](Usage)
 ### Voice Commands
 
-By default the plugin uses a Push-To-Talk system, where you can press a key to activate the voice recognition, and release to stop.\
-With the default binding being `Left Shift + Space`.
+Once installed, the Plugin uses a pre-enabled Push-To-Talk, Record Command then Send Command System. 
+Where you press the binding to "Enable" voice recording, then press the bind again to "Disable" voice recording.
+The default binding being `Left ALT`.
 
-On release of the Push-To-Talk Key, the plugin will attempt to recognize the command and execute it. While also displaying a voice transcription in the Transcription Visualizer.
+On the "Disabling" of the voice recording, the plugin will attempt to recognize the command and execute it. While also displaying a voice transcription in the Transcription Visualizer.
 
 #### Transcription Visualizer
 
