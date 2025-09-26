@@ -12,8 +12,8 @@
 
 [[Home|Commands]]
 
-- [[Node Editor Commands|Node-Editor]]
-- [[Localized View Commands|View]]
-- [[UserInput Commands|Input]]
-- [[Window Commands|Window]]
+- [[Node Editor Commands|Commands-Node-Editor]]
+- [[Localized View Commands|Commands-View]]
+- [[UserInput Commands|Commands-Input]]
+- [[Window Commands|Commands-Window]]
 
