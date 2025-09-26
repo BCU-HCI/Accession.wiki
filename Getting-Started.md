@@ -1,5 +1,5 @@
 
-Once the both the plugin its dependency *Python Editor Script Plugin* is installed and enabled.\
+Once the both the plugin and its dependency *Python Editor Script Plugin* is installed and enabled.\
 You can now start to use the plugin the next time you launch your projects editor. If you have any issues with the installation, please refer back to the [Installation Guide](Basics/Installation).
 
 ## Usage
