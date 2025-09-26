@@ -12,7 +12,7 @@
 
 [[Home|Commands]]
 
-- [[Graph Editor Commands|Commands-Graph-Editor]]
+- [[Graph Editor Commands|Commands-GraphEditor]]
 - [[Localized View Commands|Commands-View]]
 - [[UserInput Commands|Commands-Input]]
 - [[Window Commands|Commands-Window]]
