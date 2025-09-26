@@ -12,7 +12,7 @@
 
 [[Home|Commands]]
 
-- [[Node Editor Commands|Commands-Node-Editor]]
+- [[Graph Editor Commands|Commands-Graph-Editor]]
 - [[Localized View Commands|Commands-View]]
 - [[UserInput Commands|Commands-Input]]
 - [[Window Commands|Commands-Window]]
