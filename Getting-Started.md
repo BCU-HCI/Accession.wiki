@@ -4,7 +4,7 @@ You can now start to use the plugin the next time you launch your projects edito
 
 ## Usage
 
-The plugin is designed on an activity based system, where actions can be performed based on the current active component of the editor.\
+The plugin is designed on an activity based system, where actions can be performed based on the current active component of the editor.
 
 Such as:
 - Active Toolkit (Node-Based Editor, Level Editor, etc)
