@@ -3,7 +3,7 @@ Once installed, upon launching an Unreal Project with the plugin enabled an init
 
 If correctly installed, the Transcription Visualisation Widget will appear:
 ![Unreal With Plugin Window.png](Images/Transcription-Visualizer.png)\
-*However, if it fails to appear refer back to [Plugin Installation](Basics/Installation) and verify with the built-in console.*
+*However, if it fails to appear refer back to [Plugin Installation](Installation) and verify with the built-in console.*
 
 ## How it Works
 The command system works by only providing the commands that currently apply to the users activity. Aka whatever Window, Toolkit, or Context Menu, etc that is currently the "Active" UI target.
