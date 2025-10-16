@@ -28,5 +28,5 @@ The Plugin has Two Separate Runtime Components:
 ## Next Steps
 
 First, read the [Installation Page](Installation) for plugin installation.
-Then, follow the instructions provided in the [Getting Started Page](Getting Started).
+Then, follow the instructions provided in the [Getting Started Page](Getting%20Started).
 
