@@ -4,27 +4,22 @@ You can now start to use the plugin the next time you launch your projects edito
 
 ## Usage
 
-The plugin is designed on an activity based system, where actions can be performed based on the current active component of the editor.
-
+The plugin works through issuing voice commands, through any detected microphones, and sending them to the users current focus within the editor.
 Such as:
 - Active Toolkit (Node-Based Editor, Level Editor, etc)
 - Active Window
 
+These detected commands are then displayed within the visualiser located at the bottom centre of the current focused window, as seen here:
+![Transcription-Visualizer Image](Images/Transcription-Visualizer.png)
+
 [Further Information](Usage)
-### Voice Commands
+#### Voice Detection
 
 Once installed, the Plugin uses a pre-enabled Push-To-Talk, Record Command then Send Command System. 
 Where you press the binding to "Enable" voice recording, then press the bind again to "Disable" voice recording.
 The default binding being `Left ALT`.
 
 On the "Disabling" of the voice recording, the plugin will attempt to recognize the command and execute it. While also displaying a voice transcription in the Transcription Visualizer.
-
-#### Transcription Visualizer
-
-The Transcription Visualizer is a small dynamicly sized window that displays by default the last 2 transcriptions.\
-With the Visualizer hovering over the bottom center of the top active window in the editor.
-
-![Transcription-Visualizer Image](Images/Transcription-Visualizer.png)
 
 #### Commands
 
