@@ -69,3 +69,9 @@ Regenerate the projects solution file (right click on the `.uproject` and choose
 Open the Solution in Visual Studio and build it (`F5` by default).
 
 </details>
+
+## Launching the Plugin
+
+Once installed, upon launching the plugin for the first time, users will be prompted with an in-engine installation. This can take up to 10 minutes depending on network speeds. However, once the process is finished and in-engine dependencies installed the installation is complete.
+
+Relaunching the editor once complete is recommened, to verify installation was successful. 
