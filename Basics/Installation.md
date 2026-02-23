@@ -35,6 +35,43 @@ With the following CUDA Library Requirements:
 - [cuBLAS for CUDA 12](https://developer.nvidia.com/cublas)
 - [cuDNN 8 for CUDA 12](https://developer.nvidia.com/cudnn)
 
+Once cuDNN is installed, you must ensure it has been correctly added to your systems environment variables so Accession can find it. Follow the below instructions for your operating systems.
+
+<details>
+<summary>
+
+##### Windows Environment
+</summary>
+
+1. Open your Start Menu and search for "Edit the system environment variables".
+> Note: If you do not have administrator priviledges, search for "Edit environment variables for your account" instead.
+
+2. In the Systems Properties window, click Environment Variables button.
+3. Under the "System Variables" section, find and select the variable named *Path*, then click *Edit*.
+4. Check the list of path for your cuDNN `bin` folder. By default, this looks like: `C:\Program Files\NVIDIA\CUDNN\<VERSION>\bin`.
+5. If it is missing, click *New* and paste the directory path where you installed cuDNN. (Be sure to replace the `<VERSION>` with your actual installed version number, which you can verify using File Explorer).
+
+</details>
+
+<details>
+<summary>
+
+##### Linux Environment
+</summary>
+
+On Linux, you need to update your `LD_LIBRARY_PATH` so your system knows where the cuDNN libraries are located. This is typically done by editing your shell profile.
+
+1. Open your terminal
+2. Open your shell configuration file in a text editor (e.g., `nano ~/.bashrc` if you use bash, or `nano ~/.zshrc` if you use Zsh).
+3. Scroll to the bottom of the file and add the following lines. (Note: Adjust the `/usr/local/cuda` path if you installed cuDNN in a custom directory):
+```bash
+export PATH=/usr/local/cuda/bin:$PATH
+export LD_LIBRARY_PATH=/usr/local/cuda/lib64:$LD_LIBRARY_PATH
+```
+4. Save the file and exit the editor (`Ctrl+O`, `Enter`, then `Ctrl+X` in nano).
+
+</details>
+
 ## Plugin Installation
 
 <details>
