@@ -35,8 +35,7 @@ With the following CUDA Library Requirements:
 - [cuBLAS for CUDA 12](https://developer.nvidia.com/cublas)
 - [cuDNN 8 for CUDA 12](https://developer.nvidia.com/cudnn)
 
-Once cuDNN is installed, you must ensure it has been correctly added to your systems environment variables so Accession can find it. Follow the below instructions for your operating systems.
-
+Once cuDNN is installed, you must ensure it has been correctly added to your systems environment variables so Accession can find it. Follow the below instructions for your operating system:
 <details>
 <summary>
 
