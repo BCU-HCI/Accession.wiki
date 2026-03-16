@@ -1,12 +1,10 @@
 
 [[Home]]\
-[API Reference](https://bcu-hci.github.io/Accession/)
 
 ### Basics
 [[Installation]]\
 [[Getting Started]]\
 [[Usage]]\
-[[Phrase Tree Architecture|Phrase-Tree-Architecture]]
 
 ### Commands
 
@@ -16,4 +14,8 @@
 - [[Localized View Commands|Commands-View]]
 - [[UserInput Commands|Commands-Input]]
 - [[Window Commands|Commands-Window]]
+
+### Technical Details
+[API Reference](https://bcu-hci.github.io/Accession/)
+[[Architecture|Phrase-Tree-Architecture]]
 
