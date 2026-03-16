@@ -1,10 +1,10 @@
 
-[[Home]]\
+[[Home]]
 
 ### Basics
 [[Installation]]\
 [[Getting Started]]\
-[[Usage]]\
+[[Usage]]
 
 ### Commands
 
