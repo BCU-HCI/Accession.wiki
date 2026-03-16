@@ -1,7 +1,5 @@
 
-[[Home]]
-
-### Basics
+[[Home]] \
 [[Installation]]\
 [[Getting Started]]\
 [[Usage]]
