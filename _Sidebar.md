@@ -1,7 +1,7 @@
 
 [[Home]] \
 [[Quick Install|Home#quick-install]]\
-[[Getting Started|Home#getting-started]]\
+[[Getting Started|Home#getting-started]]
 
 ### Commands
 
