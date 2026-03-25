@@ -29,7 +29,7 @@ Once added to your library, you can install into your selected Unreal Engine ver
 
 ![Epic Games Launcher - Install to Engine Image](Images/Epic-Games-Launcher.png)
 
-*Note: You can install the plugin manually through [Github Releases](https://github.com/BCU-HCI/Accession/releases). Download the latest release, and follow the instructions in the [Installation Page](Installation.md) to install the plugin manually.*
+*Note: You can install the plugin manually through [Github Releases](https://github.com/BCU-HCI/Accession/releases). Download the latest release, and follow the instructions in the [Installation Page](Installation) to install the plugin manually.*
 
 Once installed within the Unreal Editor, ensure the plugin and its dependency *Python Editor Script Plugin* are enabled in your project. To do this, open your Unreal Engine Editor, navigate to `Edit > Plugins`, and search for "Accession". Ensure both the *Accession* plugin and the *Python Editor Script Plugin* are enabled, then restart your editor to apply the changes.
 
